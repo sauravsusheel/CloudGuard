@@ -1,0 +1,39 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets, credentials, and environment variables (NEVER commit these!)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.aws/
+credentials
+aws_credentials*
+
+# Local SQLite database files
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+
+# Generated reports and exports
+exports/
+*.csv
+*.pdf
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
